@@ -49,4 +49,4 @@ group :development, :test do
   gem "rubocop-rails-omakase", require: false
 end
 
-gem "openai", "~> 0.43.0"
+gem "openai", "~> 0.53.0"
